@@ -1,6 +1,5 @@
 # Windows-10-Assumed-Breach-Evasion.md
 Windows 10 Assumed Breach &amp; Evasion
-# 🪟 Project: Windows 10 Assumed Breach & Evasion
 
 ## 📌 Executive Summary
 Simulated a "Post-Compromise" scenario on a fully patched Windows 10 Enterprise environment. The objective was to test the effectiveness of "Fileless" malware delivery methods and establish a persistent Command & Control (C2) channel in a defended network.
@@ -26,4 +25,4 @@ Simulated a "Post-Compromise" scenario on a fully patched Windows 10 Enterprise 
 - Successfully established a Meterpreter Session (ID: 2).
 - **Surveillance:** Executed `screenshot` command to capture desktop activity.
 - **Enumeration:** Ran `sysinfo` to fingerprint the OS version and architecture.
-- **Evidence:** [Insert your screenshot.jpeg here]
+- **Evidence:** https://freeimage.host/i/f8wXwpR
